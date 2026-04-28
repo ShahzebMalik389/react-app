@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+     background-color: #e6e6e6;
+}
+.btn{
+    background-color: #ffffff;
+    padding: 12px 20px;
+    border: 0;
+    outline: 0;
+    border-radius: 30px;
+    color: black;
+font-size: 16px;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+cursor: pointer;
+}
+.btn.dark-btn{
+    background-color: rgb(73, 73, 243);
+    color: white;
+    display: inline-flex;
+    
+    
+}
+.Container{
+    padding-left: 10%;
+    padding-right: 10%;
+}
+.active-link {
+  background-color: blue;
+  color: white;
+  border-radius: 5px;
+}

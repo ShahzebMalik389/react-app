@@ -1,0 +1,26 @@
+.campus{
+    margin: 80px auto;
+    text-align: center;
+    width: 90%;
+}
+.gallery{
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+.gallery img{
+    width: 23%;
+    border-radius: 10px;
+}
+.dark-btn span{
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+.myarrow{
+    font-size: 22px;
+    text-align: center;
+    margin-left: 8px;
+}
